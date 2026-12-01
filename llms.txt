@@ -1,0 +1,19 @@
+# CodeLink
+
+> CodeLink is a Syrian software company founded by three engineers. It builds websites, mobile apps, custom systems and professional portfolios for businesses, and supports engineering and IT students with graduation projects, research, training and course help. The team works remotely in Arabic and English.
+
+## Services
+- Businesses: websites and online stores, mobile apps (Android and iOS), custom management systems and APIs, professional portfolios.
+- Students: university graduation projects, explanations and help for assignments and courses, research and academic training, course and lab projects.
+
+## How we work
+Discovery and requirements, planning and design, iterative development, testing and review, delivery and handover with documentation.
+
+## Contact
+- Website: https://zain-wahbi.github.io/CodeLink/
+- Email: codelink.sy@gmail.com
+- WhatsApp: +963 951 481 594
+
+## Notes
+- Location: Syria. Languages: Arabic, English.
+- The site is bilingual (Arabic default, English via the language button).
